@@ -1,0 +1,302 @@
+[
+  {
+    "id": "p1",
+    "name": "Sony Noise-Canceling Headphones",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 348.00,
+    "tags": ["audio", "wireless", "headphones", "bluetooth"],
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p2",
+    "name": "Apple MacBook Air M2",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 1199.00,
+    "tags": ["laptop", "apple", "computer", "work"],
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p3",
+    "name": "Organic Cotton T-Shirt",
+    "category": "Clothing",
+    "niche": "Apparel",
+    "price": 25.00,
+    "tags": ["shirt", "cotton", "casual", "apparel"],
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p4",
+    "name": "Running Shoes - Jet Black",
+    "category": "Shoes",
+    "niche": "Apparel",
+    "price": 120.00,
+    "tags": ["shoes", "running", "sports", "athletic"],
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p5",
+    "name": "Smart Fitness Watch",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 199.99,
+    "tags": ["watch", "fitness", "wearable", "health"],
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p6",
+    "name": "Minimalist Ceramic Mug",
+    "category": "Home & Kitchen",
+    "niche": "Home",
+    "price": 18.50,
+    "tags": ["mug", "coffee", "ceramic", "kitchen"],
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p7",
+    "name": "Leather Bifold Wallet",
+    "category": "Accessories",
+    "niche": "Apparel",
+    "price": 45.00,
+    "tags": ["wallet", "leather", "accessory", "men"],
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p8",
+    "name": "Mechanical Gaming Keyboard",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 129.99,
+    "tags": ["keyboard", "gaming", "mechanical", "computer"],
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p9",
+    "name": "Wireless Gaming Mouse",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 79.99,
+    "tags": ["mouse", "gaming", "wireless", "computer"],
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1527814050087-379381547969?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p10",
+    "name": "Classic Aviator Sunglasses",
+    "category": "Accessories",
+    "niche": "Apparel",
+    "price": 150.00,
+    "tags": ["sunglasses", "eyewear", "fashion", "accessories"],
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p11",
+    "name": "Yoga Mat with Alignment Lines",
+    "category": "Fitness",
+    "niche": "Health & Wellness",
+    "price": 35.00,
+    "tags": ["yoga", "fitness", "mat", "workout"],
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p12",
+    "name": "Gourmet Coffee Beans",
+    "category": "Food & Beverage",
+    "niche": "Home",
+    "price": 22.00,
+    "tags": ["coffee", "beans", "gourmet", "drink"],
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1559525839-b184a4d698c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p13",
+    "name": "Stainless Steel Water Bottle",
+    "category": "Home & Kitchen",
+    "niche": "Home",
+    "price": 28.00,
+    "tags": ["bottle", "water", "stainless steel", "kitchen", "hydration"],
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p14",
+    "name": "Denim Jacket",
+    "category": "Clothing",
+    "niche": "Apparel",
+    "price": 85.00,
+    "tags": ["jacket", "denim", "fashion", "apparel"],
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p15",
+    "name": "Wireless Bluetooth Speaker",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 89.99,
+    "tags": ["speaker", "audio", "bluetooth", "wireless"],
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p16",
+    "name": "Smart Home Hub",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 129.00,
+    "tags": ["smart home", "hub", "electronics", "automation"],
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1558089687-f282ffcbc126?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p17",
+    "name": "Set of 3 Succulents",
+    "category": "Home & Garden",
+    "niche": "Home",
+    "price": 24.99,
+    "tags": ["plants", "decor", "home", "garden", "succulents"],
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p18",
+    "name": "Professional Chef's Knife",
+    "category": "Home & Kitchen",
+    "niche": "Home",
+    "price": 110.00,
+    "tags": ["knife", "kitchen", "cooking", "chef"],
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1593618998160-e34014e67546?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p19",
+    "name": "Travel Backpack",
+    "category": "Accessories",
+    "niche": "Apparel",
+    "price": 95.00,
+    "tags": ["backpack", "travel", "bag", "accessory"],
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p20",
+    "name": "Acoustic Guitar",
+    "category": "Musical Instruments",
+    "niche": "Hobbies",
+    "price": 250.00,
+    "tags": ["guitar", "music", "instrument", "acoustic"],
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p21",
+    "name": "4K Curved Monitor",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 350.00,
+    "tags": ["monitor", "display", "computer", "4k"],
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p22",
+    "name": "Ergonomic Mouse Pad",
+    "category": "Accessories",
+    "niche": "Tech",
+    "price": 15.00,
+    "tags": ["mousepad", "ergonomic", "computer", "desk"],
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p23",
+    "name": "USB-C Multiport Hub",
+    "category": "Electronics",
+    "niche": "Tech",
+    "price": 45.00,
+    "tags": ["usb", "hub", "adapter", "computer"],
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1601509177114-1e7844fb263c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p24",
+    "name": "Slim Fit Jeans",
+    "category": "Clothing",
+    "niche": "Apparel",
+    "price": 60.00,
+    "tags": ["jeans", "denim", "pants", "casual"],
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p25",
+    "name": "Pullover Hoodie",
+    "category": "Clothing",
+    "niche": "Apparel",
+    "price": 40.00,
+    "tags": ["hoodie", "sweatshirt", "casual", "warm"],
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p26",
+    "name": "Classic Canvas Sneakers",
+    "category": "Shoes",
+    "niche": "Apparel",
+    "price": 55.00,
+    "tags": ["shoes", "sneakers", "casual", "footwear"],
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p27",
+    "name": "Cozy Throw Blanket",
+    "category": "Home & Garden",
+    "niche": "Home",
+    "price": 30.00,
+    "tags": ["blanket", "home", "cozy", "bedroom"],
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1580828369062-81e550e4b772?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p28",
+    "name": "Essential Oil Diffuser",
+    "category": "Home & Kitchen",
+    "niche": "Home",
+    "price": 35.00,
+    "tags": ["diffuser", "oils", "home", "aromatherapy"],
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1602928321679-560bb453f190?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p29",
+    "name": "Whey Protein Powder",
+    "category": "Food & Beverage",
+    "niche": "Health & Wellness",
+    "price": 45.00,
+    "tags": ["protein", "workout", "fitness", "supplement"],
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": "p30",
+    "name": "Speed Jump Rope",
+    "category": "Fitness",
+    "niche": "Health & Wellness",
+    "price": 12.00,
+    "tags": ["jumprope", "workout", "fitness", "cardio"],
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+  }
+]
